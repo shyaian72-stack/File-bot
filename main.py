@@ -49,7 +49,7 @@ from telegram.ext import (
 # exposed, revoke it via @BotFather (/revoke) and generate a new one.
 
 def _load_token() -> str:
-    token = os.environ.get("BOT_TOKEN")
+    token = os.environ.get("9176641274:AAFIRl6cLkbxfjgPQK2MNIokYvXw6bP786o")
     if token:
         return token.strip()
     token_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), "token.txt")
