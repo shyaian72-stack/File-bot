@@ -64,7 +64,7 @@ def _load_token() -> str:
     )
 
 
-BOT_TOKEN = _load_token()
+9176641274:AAFIRl6cLkbxfjgPQK2MNIokYvXw6bP786o = _load_token()
 OWNER_ID = int(os.environ.get("OWNER_ID", "0"))
 BOT_USERNAME = os.environ.get("BOT_USERNAME", "FILE_STORE_42_BOT")
 
